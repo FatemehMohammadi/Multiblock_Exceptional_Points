@@ -5,6 +5,8 @@ The programs construct sparse perturbations of nilpotent matrices, check
 characteristic polynomials and discriminants, follow eigenvalues around
 parameter loops, and calculate passive scattering responses.
 
+[Supplementary material (S1–S5)](JPA_Supplement.pdf)
+
 ## Run the calculations
 
 The suite was tested with Python 3.12.14, NumPy 2.3.5 and Matplotlib 3.10.8.
@@ -55,7 +57,7 @@ Commands for individual calculations are documented in
 `certificates/SUPPORT_OBSTRUCTION_README.txt`, `experiments/README.md`,
 `experiments/CONTINUATION_README.txt` and
 `experiments/TROPICAL_REFINEMENT_README.txt`.
-The paper's Appendix E lists the verification ranges and counts.
+The supplementary material lists the verification ranges and counts.
 
 ## Interpreting the results
 
@@ -93,3 +95,10 @@ zero-based. Products act rightmost first, so exported chronological loop
 commands reverse the mathematical word. Sheet labels follow the chosen
 branch-cycle convention and may need to be matched to an eigensolver or
 experiment by a separate continuation.
+
+The calculations concern pole permutations, not full braid images,
+dynamical state transfer or quantum-generator compatibility.
+
+## Citation
+
+Please cite the paper and the [code and reference outputs on Zenodo](https://doi.org/10.5281/zenodo.25456459).
